@@ -3,7 +3,7 @@
     <!-- Stable versions shared by the libraries, sample and tests. -->
     <MauiVersion>10.0.110</MauiVersion>
     <MicrosoftExtensionsVersion>10.0.13</MicrosoftExtensionsVersion>
-    <AspireVersion>13.6.2</AspireVersion>
+    <AspireVersion>13.6.5</AspireVersion>
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>

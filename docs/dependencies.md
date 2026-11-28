@@ -8,7 +8,7 @@ Reviewed against the upstream registries on 21 October 2026. Application version
 | Web SDKs and boards | React 19.3.1, Angular 22.2.3, Happy DOM 21.0.4 |
 | React Native SDK and example | React Native 0.88.1, Expo 58.0.23, view-shot 6.1.1, SDWebImageWebPCoder 0.15.0 and libwebp 1.6.0; the example has its own npm lockfile |
 | Full server | Better Auth 1.7.12, pg 8.23.1, Nodemailer 10.1.7, AWS S3 client 3.1154.0, PGlite 0.5.10 |
-| .NET | SDK 10.0.402, workload set 10.0.402.1, MAUI Controls 10.0.110, Microsoft.Extensions 10.0.13, Aspire 13.6.2 |
+| .NET | SDK 10.0.402, workload set 10.0.402.1, MAUI Controls 10.0.110, Microsoft.Extensions 10.0.13, Aspire 13.6.5 |
 | .NET supporting libraries | SkiaSharp 4.153.1, Microsoft.NET.Test.Sdk 18.11.0, xUnit 2.9.3, Visual Studio adapter 4.0.1, JsonSchema.Net 9.4.1 |
 | Android | AGP 9.4.1, Gradle 9.8.2, Kotlin 2.4.21, Temurin 27, Android SDK 37.2, build tools 37.0.0, Compose BOM 2026.09.00 |
 | Android libraries | Coroutines 1.11.0, serialization 1.12.0, core-ktx 1.19.1, activity-compose 1.13.0, appcompat 1.8.0, Material 1.14.0 |
