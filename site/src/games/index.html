@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Notato games</title>
-<meta name="description" content="Two small games and a toy from Notato: fire potatoes at bugs, bin the notes your agent resolved, or just blow up potatoes.">
-<link rel="icon" href="../notato.png">
+<title>Tato's Arcade</title>
+<meta name="description" content="Tato's Arcade for iPhone and iPad: ten games starring Tato, a potato superhero with a sticky note for a cape. Daily challenges, a wardrobe and no account needed.">
+<link rel="icon" href="app/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Caveat:wght@500..700&family=Figtree:ital,wght@0,400..700;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="../base.css">
 <link rel="stylesheet" href="games.css">
 <script type="module">
-  // Your best score on each card, if this browser has one.
+  // Your best score on each browser game's card, if this browser has one.
   for (const node of document.querySelectorAll("[data-best]")) {
     let best = 0;
     try {
@@ -25,7 +25,7 @@
 </script>
 </head>
 <body>
-<a class="skip" href="#games">Skip to the games</a>
+<a class="skip" href="#main">Skip to the content</a>
 <header class="nav">
   <div class="wrap nav-in">
     <a class="brand" href="../index.html"><img src="../notato.png" alt="" width="34" height="34"><span>Notato</span></a>
@@ -35,15 +35,70 @@
       <a href="index.html" aria-current="page">Games</a>
       <a href="../docs/index.html">Docs</a>
     </nav>
-    <a class="btn btn-sm btn-tab" href="../docs/index.html">Get started</a>
+    <a class="btn btn-sm btn-tab" href="support.html">Contact</a>
   </div>
 </header>
 
-<main class="wrap games" id="games">
-  <h1>Notato games</h1>
-  <p class="games-lede">Notato turns feedback into fixes. These turn it into potatoes. Two small games and a toy for the minute while your agent works through the notes.</p>
+<main class="games app-page" id="main">
+  <section class="wrap app-hero">
+    <img class="app-icon" src="app/icon.png" alt="" width="160" height="160">
+    <div>
+      <h1>Tato's Arcade</h1>
+      <p class="app-tagline">Ten games. One potato hero.</p>
+      <p class="games-lede">Tato is a potato superhero with a teal mask, red boots and a sticky note for a cape. Run from the Masher, hold the veg patch against the bugs and build shelters from a ketchup storm. Every chip you earn spends in any game.</p>
+      <div class="app-actions">
+        <span class="app-soon">Coming soon to the App Store</span>
+        <a class="btn btn-ghost" href="#browser">Play in your browser</a>
+      </div>
+      <p class="app-meta">iPhone and iPad. Free, with optional purchases. No account needed.</p>
+    </div>
+  </section>
 
-  <div class="game-cards">
+  <section class="app-shots" aria-label="Screenshots">
+    <ul>
+      <li><img src="app/hub.jpg" alt="The arcade menu: ten games, chips to spend and a game to continue" width="600" height="1304" loading="lazy" decoding="async"></li>
+      <li><img src="app/bug-patch.jpg" alt="Bug Patch: Tato holds the veg patch against a swarm of bugs" width="600" height="1304" loading="lazy" decoding="async"></li>
+      <li><img src="app/spud-up.jpg" alt="Spud Up: Tato bounces up through the garden" width="600" height="1304" loading="lazy" decoding="async"></li>
+      <li><img src="app/sauce-shelter.jpg" alt="Sauce Shelter: a hideout of lids and tins keeps the Spudlings dry from a ketchup storm" width="600" height="1304" loading="lazy" decoding="async"></li>
+      <li><img src="app/mash-dash.jpg" alt="Mash Dash: Tato runs down a chip shop street away from the Masher" width="600" height="1304" loading="lazy" decoding="async"></li>
+      <li><img src="app/patch-match.jpg" alt="Patch Match: a board of vegetables to match" width="600" height="1304" loading="lazy" decoding="async"></li>
+      <li><img src="app/pot-luck.jpg" alt="Pot Luck: potatoes merging in the pot" width="600" height="1304" loading="lazy" decoding="async"></li>
+      <li><img src="app/spud-toss.jpg" alt="Spud Toss: flicking a spud into the bin across the kitchen" width="600" height="1304" loading="lazy" decoding="async"></li>
+    </ul>
+  </section>
+
+  <section class="wrap app-section">
+    <h2 class="games-section">Ten games</h2>
+    <ul class="app-games">
+      <li><h3>Mash Dash</h3><p>Dodge, jump and slide down three lanes with the Masher behind you. In Turbo Dash, outrun a boulder and keep clear of the lava.</p></li>
+      <li><h3>Bug Patch</h3><p>Beetles and slugs swarm the veg patch. Steer Tato while sticky notes, ketchup and his cape fight back, then take on the Masher.</p></li>
+      <li><h3>Spud Up</h3><p>Bounce up the kitchen wall, squash bugs from above and go Super. In Moon Bounce, a jetpack gets you between lunar platforms.</p></li>
+      <li><h3>Sauce Shelter</h3><p>Stack lids, boards and tins to keep the Spudlings dry in a ketchup storm, across 120 levels.</p></li>
+      <li><h3>Patch Match</h3><p>Match vegetables, clear what's in the way and earn stars across 120 levels.</p></li>
+      <li><h3>Pot Luck</h3><p>Drop potatoes in the pot. Two the same merge into a bigger one, all the way to Golden Tato.</p></li>
+      <li><h3>Sauce Rocket</h3><p>Hold to fly on a squirt of ketchup, let go to drop between the obstacles.</p></li>
+      <li><h3>Spud Toss</h3><p>Flick peels, chips and spuds into the bin, aiming against the crosswind.</p></li>
+      <li><h3>Spud Cannon</h3><p>Fire Tato at the bug on top of the potato tower. Or switch to Mash Pit and blow the whole lot up.</p></li>
+      <li><h3>After Hours</h3><p>Sixty seconds to chase a high score. One free round a day, or unlock more with chips.</p></li>
+    </ul>
+  </section>
+
+  <section class="wrap app-section">
+    <h2 class="games-section">Fair to play</h2>
+    <ul class="app-points">
+      <li><h3>Free to play</h3><p>Every game is free to play. Chips come from playing, not from paying.</p></li>
+      <li><h3>Ads only when you choose</h3><p>Watch an ad to double your chips or carry on a run, if you want to. A one-time purchase removes the ads between runs.</p></li>
+      <li><h3>No tracking</h3><p>No account, no sign-in, and no tracking across other apps. Your progress stays on your device. <a href="privacy.html">Privacy policy</a></p></li>
+      <li><h3>Daily challenges</h3><p>A new challenge every day, weekly goals, Game Center leaderboards and ten achievements to earn.</p></li>
+      <li><h3>Dress Tato up</h3><p>Spend chips on capes, hats, trails, new places to play and decorations for the kitchen.</p></li>
+      <li><h3>Plays offline</h3><p>Every game works without a connection, on the train or on a plane.</p></li>
+    </ul>
+  </section>
+
+  <section class="wrap app-section" id="browser">
+    <h2 class="games-section">Play in your browser</h2>
+    <p class="games-lede">Three small potato games to try right here, no download needed.</p>
+    <div class="game-cards">
     <a class="game-card" href="spud-cannon.html">
       <svg viewBox="0 0 480 270" aria-hidden="true">
         <defs>
@@ -86,7 +141,7 @@
         </g>
       </svg>
       <div class="game-card-body">
-        <h2>Spud Cannon</h2>
+        <h3>Spud Cannon</h3>
         <p>A bug has landed on a tower of potatoes. Knock it off with another potato. Drag back to aim, mind the wind, and try not to hit the tower.</p>
         <p class="game-best" data-best="spud-cannon" data-unit="points" hidden></p>
         <span class="play">Play <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
@@ -128,7 +183,7 @@
         </g>
       </svg>
       <div class="game-card-body">
-        <h2>Inbox Zero</h2>
+        <h3>Inbox Zero</h3>
         <p>Your agent fixed them. You get to bin them. Flick each resolved note at the bin, and aim into the fan.</p>
         <p class="game-best" data-best="inbox-zero" data-unit="points" hidden></p>
         <span class="play">Play <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
@@ -163,19 +218,33 @@
         <g fill="#23262b"><circle cx="415" cy="78" r="2"/><circle cx="425" cy="82" r="2"/></g>
       </svg>
       <div class="game-card-body">
-        <h2>Mash Pit</h2>
+        <h3>Mash Pit</h3>
         <p>No score, no rules. A potato launcher that never runs out, a tower to blow up, and buttons for spud rain and worse.</p>
         <span class="play">Play <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </div>
     </a>
   </div>
+  </section>
+
+  <section class="wrap app-section">
+    <div class="app-contact">
+      <div>
+        <h2>Need a hand?</h2>
+        <p>Lost purchases, a bug or an idea for Tato: we read every email.</p>
+      </div>
+      <div class="app-contact-actions">
+        <a class="btn btn-tab" href="mailto:hello@games.notato.dev">hello@games.notato.dev</a>
+        <a class="btn btn-ghost" href="support.html">Help and FAQ</a>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <span class="brand"><img src="../notato.png" alt="" width="28" height="28"><span>Notato</span></span>
-    <p>Figma-style comments for your running app, for coding agents and the people who build with them.</p>
-    <p class="foot-links"><a href="../docs/index.html">Docs</a><a href="https://github.com/notatorg/notato">Source on GitHub</a><a href="../index.html">Home</a></p>
+    <span class="brand"><img src="app/icon.png" alt="" width="28" height="28"><span>Tato's Arcade</span></span>
+    <p>Ten games and one potato hero, from the people who make Notato.</p>
+    <p class="foot-links"><a href="index.html">Tato's Arcade</a><a href="support.html">Help and contact</a><a href="privacy.html">Privacy policy</a><a href="../index.html">Notato</a></p>
   </div>
 </footer>
 </body>
