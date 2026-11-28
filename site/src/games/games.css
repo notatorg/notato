@@ -76,7 +76,8 @@
     gap: 6px;
     padding: 18px 20px 20px;
 }
-.game-card h2 {
+.game-card h2,
+.game-card h3 {
     font-size: 24px;
     letter-spacing: -0.015em;
 }
@@ -480,5 +481,188 @@
     }
     .overlay-card h2 {
         font-size: 25px;
+    }
+}
+
+/* ------------------------------------------------------- Tato's Arcade app */
+.app-page {
+    padding-top: 0;
+}
+.app-hero {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 32px;
+    align-items: center;
+    padding-block: 48px 28px;
+}
+.app-icon {
+    width: 160px;
+    height: 160px;
+    border-radius: 36px;
+    box-shadow: var(--shadow-lg);
+}
+.app-tagline {
+    margin-top: 6px;
+    color: var(--potato);
+    font: 700 clamp(20px, 2.6vw, 26px) / 1.2 var(--f-display);
+}
+.app-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-top: 22px;
+}
+.app-soon {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 12px;
+    background: var(--ink);
+    color: var(--bg);
+    font-weight: 700;
+}
+.app-meta {
+    margin-top: 12px;
+    color: var(--ink-3);
+    font-size: 15px;
+}
+
+/* A row of phone screenshots that scrolls sideways, edge to edge. */
+.app-shots ul {
+    display: flex;
+    gap: 18px;
+    margin: 0;
+    padding: 12px max(16px, calc((100vw - 1120px) / 2)) 28px;
+    overflow-x: auto;
+    list-style: none;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: max(16px, calc((100vw - 1120px) / 2));
+    overscroll-behavior-x: contain;
+}
+.app-shots li {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+}
+.app-shots img {
+    display: block;
+    width: clamp(180px, 22vw, 250px);
+    height: auto;
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+.app-section {
+    padding-top: 36px;
+}
+.app-section .games-lede {
+    margin-top: 6px;
+}
+.games-section {
+    font-size: clamp(26px, 3.4vw, 34px);
+    letter-spacing: -0.02em;
+}
+.app-games,
+.app-points {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 14px;
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+}
+.app-games li,
+.app-points li {
+    padding: 18px 20px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--surface);
+}
+.app-games h3,
+.app-points h3 {
+    font-size: 19px;
+    letter-spacing: -0.01em;
+}
+.app-games p,
+.app-points p {
+    margin-top: 4px;
+    color: var(--ink-2);
+    font-size: 16px;
+}
+.app-section .game-cards {
+    margin-top: 20px;
+}
+
+.app-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    padding: 28px;
+    border-radius: 20px;
+    background: var(--potato-soft);
+    color: var(--ink);
+}
+.app-contact h2 {
+    font-size: 28px;
+}
+.app-contact p {
+    margin-top: 4px;
+    color: var(--ink-2);
+}
+.app-contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.app-contact .btn {
+    overflow-wrap: anywhere;
+}
+
+/* The help and privacy pages: one readable column. */
+.app-doc {
+    max-width: 760px;
+}
+.app-doc h2 {
+    margin-top: 36px;
+    font-size: 24px;
+    letter-spacing: -0.015em;
+}
+.app-doc h3 {
+    margin-top: 18px;
+    font-size: 18px;
+}
+.app-doc p {
+    margin-top: 8px;
+    color: var(--ink-2);
+}
+.app-doc .games-lede {
+    margin-top: 14px;
+}
+.app-doc a {
+    color: var(--tab);
+    text-underline-offset: 3px;
+}
+.app-updated {
+    color: var(--ink-3);
+    font: 500 13px / 1.4 var(--f-mono);
+}
+
+@media (max-width: 640px) {
+    .app-hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+        padding-top: 32px;
+    }
+    .app-icon {
+        width: 96px;
+        height: 96px;
+        border-radius: 22px;
+    }
+    .app-contact {
+        padding: 22px;
     }
 }
