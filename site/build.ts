@@ -210,6 +210,8 @@ if (flag("--serve")) {
         ".js": "text/javascript; charset=utf-8",
         ".png": "image/png",
         ".svg": "image/svg+xml",
+        ".jpg": "image/jpeg",
+        ".txt": "text/plain; charset=utf-8",
         ".json": "application/json",
     };
     Bun.serve({

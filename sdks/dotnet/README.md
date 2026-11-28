@@ -213,17 +213,22 @@ Notato asks the server what the token may do before it connects. With a capture-
 - Shaking does not reach the iOS simulator. Use `INotato.ShowToolbar()` there.
 - Verified on the iPhone 17 Pro simulator (iOS 26.5) and an Android 16 emulator, against `notato dev`, by tapping and typing through the whole loop on both. Not yet run: Mac Catalyst, physical devices, a `notato serve` server with a token.
 
-## Hiding completed annotations
+## Hiding done annotations
 
-On a resolved or reverted note, open **More options → Hide from this app** to hide
-its pin and card on this device. In **Settings**, **Hide completed annotations**
-hides completed notes across every screen at once, including notes beyond the
-150 drawn pins. **Restore hidden annotations** brings them back.
+In **Settings**, turn on **Hide done annotations** to leave every resolved,
+reverted and dismissed note out of the pins and the Notes list on this device,
+across every screen and including notes finished later. A note that is reopened
+comes back by itself, and turning the switch off shows them all again. The switch
+takes effect as soon as it is flipped (no **Save** needed) and survives app
+restarts when runtime preferences are remembered.
+
+To hide one finished note, open **More options → Hide from this app** on it.
+**Restore hidden annotations** in **Settings** (shown while there are any) brings
+those back. That preference is scoped to the server, project, mode, credential
+and name.
 
 Hiding keeps the feedback, screenshots and thread in the dashboard and exports.
-It never changes the note on the server. Reopened tasks and new agent questions
-remain visible. The preference is scoped to the server, project, mode, credential
-and name, and survives app restarts when runtime preferences are remembered.
+It never changes the note on the server.
 
 ## Development
 
@@ -245,7 +250,7 @@ The code, in `src/Notato.Maui`:
 - `Native/`: the overlay's host on each platform (a window of its own on iOS and Mac Catalyst, a view in the top window on Android), and the screenshot.
 - `Inspection/`: reading the app's visual tree (hit-testing, selectors, text, privacy, XAML source info). `Capture/` draws the screenshots, `Net/` is the HTTP API, `Runtime/` what is kept on the device and recorded from the app.
 
-The sample is a small Shell shop with a modal checkout and a **Feedback** tab that drives `INotato`. Point it at another server with an environment variable (`Notato__Server=http://localhost:4790`; on the simulator, `SIMCTL_CHILD_Notato__Server` with `xcrun simctl launch`). Build it with `-p:NotatoSampleDevFlow=true` to include the MAUI DevFlow agent, for driving it from a terminal.
+The sample is a small Shell shop with a modal checkout and a **Feedback** tab that drives `INotato`. Point it at another server with an environment variable (`Notato__Server=http://localhost:4790`; on the simulator, `SIMCTL_CHILD_Notato__Server` with `xcrun simctl launch`). Its dependencies use stable releases only.
 
 `src/Notato.Maui/build/Notato.Maui.targets` ships in the package (`buildTransitive`) and records each assembly's project path from the repository root, in Debug builds only (the repository's absolute path names your machine and user: `<NotatoSourceInfo>true</NotatoSourceInfo>` records it in other configurations too, `false` in none); a project reference imports it by hand, as the sample does.
 
