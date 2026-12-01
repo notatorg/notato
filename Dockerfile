@@ -10,7 +10,7 @@
 # that is. Dependabot moves the FROM images (the syntax line above is moved by hand). Bun here is the version CI uses
 # (.github/workflows): move them together.
 
-FROM oven/bun:1.4.4@sha256:1d22548f177f4ff38e0c15baa3c2c46c6c2060ba2d1bc573bb4720b407548f1d AS build
+FROM oven/bun:1.4.5@sha256:3aa040e5445efa09d75bb428a64ba50db13e2b3ac9b6b0c7f145615f62b2ee18 AS build
 WORKDIR /src
 # Manifests first, so dependency installs are cached until a package.json changes. Every workspace is listed
 # (scripts/repo.test.ts checks), or the frozen install would not match the lockfile.
@@ -42,7 +42,7 @@ RUN bun packages/board/scripts/build.ts --embed \
       --define="process.env.NOTATO_VERSION=\"$VERSION\"" \
       packages/cli/src/main.ts --outfile /out/notato
 
-FROM debian:trixie-slim@sha256:62bd423aeee912639ca8ee681c2b762cb3e25137e0a92b20be455898a9f034ad
+FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
 RUN useradd --system --uid 10001 --create-home notato \
  && mkdir /data && chown notato:notato /data
 COPY --from=build /out/notato /usr/local/bin/notato
