@@ -30,7 +30,7 @@
         "modern-screenshot": "^4.7.0"
     },
     "devDependencies": {
-        "fake-indexeddb": "^6.2.6",
+        "fake-indexeddb": "^6.2.8",
         "happy-dom": "^21.0.4"
     }
 }
