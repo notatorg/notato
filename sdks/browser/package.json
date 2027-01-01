@@ -23,14 +23,14 @@
         "src"
     ],
     "dependencies": {
-        "@noble/hashes": "^2.4.0",
+        "@noble/hashes": "^2.5.1",
         "@notato/core": "workspace:*",
         "@notato/schema": "workspace:*",
-        "fflate": "^0.8.3",
+        "fflate": "^0.8.4",
         "modern-screenshot": "^4.7.0"
     },
     "devDependencies": {
-        "fake-indexeddb": "^6.2.6",
+        "fake-indexeddb": "^6.2.9",
         "happy-dom": "^21.0.4"
     }
 }
