@@ -18,6 +18,12 @@
     <PackageReference Include="Aspire.Hosting" Version="$(AspireVersion)" />
     <!-- To tell a JavaScript app (Vite's variables) from the rest. -->
     <PackageReference Include="Aspire.Hosting.JavaScript" Version="$(AspireVersion)" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="11.0.1" />
   </ItemGroup>
 
   <ItemGroup>
